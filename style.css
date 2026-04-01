@@ -1,0 +1,199 @@
+@import url(https://fonts.googleapis.com/css2?family=Poppins%3Awght%40100%3B200%3B300%3B400%3B500%3B600&display=swap%27%29%3B);
+
+
+
+/* Font */
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+html{
+    font-size: 62.5%;
+}
+
+
+
+/* Scrollbar */
+::-webkit-scrollbar{
+    width: 15px
+}
+::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    background-color: #006AA3;
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar-track{
+    background-color: #001623;
+    width: 50px;
+}
+
+
+
+/* Header */
+.header{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding: 35px 12%;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.logo{
+    font-size:25px;
+    color:white;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.logo:hover{
+    color:#00446B;
+    text-shadow: 0 0 25px #00446B, 0 0 50px #00446B;
+    transform: scale(1.1);
+}
+span{
+    color: #00446B;
+}
+.navbar a{
+    font-size: 22px;
+    color:white;
+    font-weight: 500;
+    margin: 0 20px;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.navbar a:hover, .navbar a.active{
+    color:#00446B;
+    border-bottom: 3px solid #00446B;
+}
+
+
+
+
+/* Home Section */
+.home{
+    width: 100%;
+    min-width: 100vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 7em;
+    padding: 150px 12% 0;
+}
+.home-content{
+    max-width: 800px;
+}
+.home-content h1{
+    scroll-margin-top: 250px;
+    scroll-behavior: smooth;
+    font-size: 42px;
+    color:#002D47
+}
+.home-content h2{
+    font-size: 20px;
+    margin-bottom: 10px;
+    color:#00446B
+}
+.home-content p{
+    font-size: 20px;
+    color: grey;
+    margin: 25px 0 30px;
+}
+.home-img img{
+    position: relative;
+    width: 32vw;
+    border-radius: 50%;
+    width: 400px;
+    box-shadow: 0 0 25px black;
+    cursor: pointer;
+    transition: 0.2s linear;
+    margin-bottom: 100px;
+}
+
+
+
+/* About Section */
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12% 8%;
+    gap: 10cm;
+    background-color: #002D47;
+}
+.about-content h1{
+    scroll-margin-top: 180px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    text-align: center;
+    color:white;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+.about-content p{
+    margin-top: 20px;
+    text-align: center;
+    color:white;
+    font-size: 20px;
+}
+
+
+/* Tech Section */
+.tech{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15.5% 8%;
+    gap: 10cm;
+    background-color: white;
+}
+
+.tech-content h1{
+    scroll-margin-top: 180px;
+    scroll-behavior: smooth;
+    text-align: center;
+    color:#002D47;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.game-ani video{
+    display: inline-block;
+    vertical-align: middle;
+    float: left;
+    width: 250px;
+    cursor: pointer;
+}
+
+.tech-content h2{
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    color:#006AA3;
+    font-size: 32px;
+}
+.tech-content h3{
+    text-align: left;
+    margin-left: 28%;
+    color:#0088D1;
+    font-size: 22px;
+}
+.tech-content p{
+    text-align: left;
+    margin-left: 28%;
+    color:#009aed;
+    font-size: 16px;
+
+}
+
