@@ -1,7 +1,5 @@
 @import url(https://fonts.googleapis.com/css2?family=Poppins%3Awght%40100%3B200%3B300%3B400%3B500%3B600&display=swap%27%29%3B);
 
-
-
 /* Font */
 *{
     margin:0;
@@ -94,6 +92,7 @@ span{
 }
 .home-content h1{
     scroll-margin-top: 250px;
+    margin-top: -7.5%;
     scroll-behavior: smooth;
     font-size: 42px;
     color:#002D47
@@ -110,15 +109,15 @@ span{
 }
 .home-img img{
     position: relative;
+    margin-top: 5%;
     width: 32vw;
-    border-radius: 50%;
+    border-radius: 25%;
     width: 400px;
-    box-shadow: 0 0 25px black;
+    box-shadow: 0 0 15px #001a29;
     cursor: pointer;
     transition: 0.2s linear;
     margin-bottom: 100px;
 }
-
 
 
 /* About Section */
@@ -152,11 +151,10 @@ span{
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 15.5% 8%;
+    padding: 15.5%;
     gap: 10cm;
     background-color: white;
 }
-
 .tech-content h1{
     scroll-margin-top: 180px;
     scroll-behavior: smooth;
@@ -165,7 +163,6 @@ span{
     font-size: 42px;
     margin-bottom: 10px;
 }
-
 .game-ani video{
     display: inline-block;
     vertical-align: middle;
@@ -173,27 +170,96 @@ span{
     width: 250px;
     cursor: pointer;
 }
-
 .tech-content h2{
     display: inline-block;
     vertical-align: middle;
     margin-top: 20px;
     margin-bottom: 10px;
-    text-align: center;
+    margin-right: -10%;
     color:#006AA3;
     font-size: 32px;
 }
 .tech-content h3{
     text-align: left;
-    margin-left: 28%;
     color:#0088D1;
     font-size: 22px;
 }
+
 .tech-content p{
     text-align: left;
-    margin-left: 28%;
     color:#009aed;
     font-size: 16px;
+}
 
+/* Code Sentence for Java*/
+.tech-content h4{
+    text-align: left;
+    margin-left: 22%;
+    color:#0088D1;
+    font-size: 22px;
+}
+.p1{
+    text-align: left;
+    margin-left: 22%;
+    color:#009aed;
+    font-size: 16px;
+}
+
+
+/*  Create Section */
+.create{
+    display: flex;
+    flex-direction: column;
+    padding: 22%;
+    background-color: #002D47;
+}
+
+.create-content h1{
+    scroll-margin-top: 180px;
+    scroll-behavior: smooth;
+    position: relative;
+    text-align: center;
+    color:white;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+.create-content h2{
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color:white;
+    font-size: 32px;
+}
+.create-content h3{
+    text-align: left;
+    color:white;
+    font-size: 22px;
+}
+.create-content p{
+    text-align: left;
+    color:white;
+    font-size: 16px;
+}
+
+.slider {
+    position: relative;
+    width: 350px;
+    margin: 50px auto;
+    perspective: 1000px;
+    padding-top: 120px;
+}
+
+.items {
+    height: 50%;
+    width: 50%;
+    overflow: hidden;
+    border: 10px solid white;
+}
+
+.items img {
+    height: 100%;
+    width: 100%;
+    transition: all 3s ease;
 }
 
