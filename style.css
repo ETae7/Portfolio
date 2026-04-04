@@ -240,26 +240,35 @@ span{
     text-align: left;
     color:white;
     font-size: 16px;
+    margin-bottom: 10px;
 }
 
-.slider {
-    position: relative;
-    width: 350px;
-    margin: 50px auto;
-    perspective: 1000px;
-    padding-top: 120px;
+/* List */
+.list {
+    display: flex;
+    gap: 8px;
+    padding: 16px;
+    list-style: none;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
 }
-
-.items {
-    height: 50%;
+.item {
+    flex-shrink: 0;
     width: 50%;
-    overflow: hidden;
-    border: 10px solid white;
+    height: 100%;
+    scroll-snap-align: center;
 }
-
-.items img {
+.item img {
     height: 100%;
     width: 100%;
-    transition: all 3s ease;
+} 
+.carouselContent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    height: 100%;
 }
-
+.list-wrapper {
+    position: relative;
+}
